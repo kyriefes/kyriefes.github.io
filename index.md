@@ -104,8 +104,8 @@ Hardware–software co-design projects spanning AI accelerator microarchitecture
 
 <div class="project-grid">
   <section class="project-card" aria-labelledby="project-mergeasr">
-    <a class="project-visual" href="/images/homepage/mergeasr.png" aria-label="View MergeASR hardware architecture"><img src="/images/homepage/mergeasr.png" width="2029" height="911" alt="MergeASR hardware architecture and Token Merging Engine overview" loading="lazy"></a>
-    <p class="project-caption">MergeASR accelerator and standalone Token-Merging Engine overview</p>
+    <a class="project-visual" href="/images/homepage/u55c_board.jpg" aria-label="View Xilinx Alveo U55C hardware testbench"><img src="/images/homepage/u55c_board.jpg" width="642" height="437" alt="Xilinx Alveo U55C FPGA testbench running MergeASR at 130 MHz" loading="lazy"></a>
+    <p class="project-caption">On-board Xilinx Alveo U55C testbench running MergeASR at 130 MHz</p>
     <p class="project-category">ASR acceleration &amp; HW–SW co-design</p>
     <h3 id="project-mergeasr"><a href="https://github.com/kyriefes/MergeASR">MergeASR</a></h3>
     <p>Cache-based dynamic token merging for OpenAI Whisper, delivering up to 1.50× 28nm speedup (27.9% encoder energy reduction) and 54.0%–72.5% latency reduction on Xilinx Alveo U55C with only 1.42% user LUTs and 3 DSPs.</p>
