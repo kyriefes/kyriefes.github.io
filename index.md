@@ -21,17 +21,17 @@ If you are interested in any aspect of my work, I am always open to research dis
 
 <ul class="affiliations" aria-label="Academic and industry affiliations">
   <li>
-    <a class="affiliation-logo" href="https://yuegroup.hkust.edu.hk/home" aria-label="HKUST Optical Wireless Lab"><img src="/images/homepage/hkust.svg" width="187" height="60" alt="HKUST logo"></a>
+    <a class="affiliation-logo" href="https://yuegroup.hkust.edu.hk/home" aria-label="HKUST Optical Wireless Lab"><img src="/images/homepage/hkust.png" width="285" height="96" alt="HKUST logo"></a>
     <strong>HKUST</strong>
     <span>Current · Ph.D. Candidate</span>
   </li>
   <li>
-    <a class="affiliation-logo" href="https://rivai-ic.com.cn/overview" aria-label="RIVAI official website"><img src="/images/homepage/rivai.png" width="256" height="256" alt="RIVAI logo"></a>
-    <strong>RIVAI (睿思芯科)</strong>
+    <a class="affiliation-logo" href="https://rivai-ic.com.cn/overview" aria-label="RIVAI official website"><img src="/images/homepage/rivai.png" width="303" height="124" alt="RiVAI logo"></a>
+    <strong>RiVAI (睿思芯科)</strong>
     <span>Current · LPU Architecture Designer</span>
   </li>
   <li>
-    <a class="affiliation-logo" href="https://english.hust.edu.cn/" aria-label="HUST official website"><img src="/images/homepage/hust.png" width="324" height="70" alt="HUST logo"></a>
+    <a class="affiliation-logo" href="https://english.hust.edu.cn/" aria-label="HUST official website"><img src="/images/homepage/hust.png" width="1024" height="323" alt="HUST logo"></a>
     <strong>HUST</strong>
     <span>Previous · M.Eng. (2021–2024)</span>
   </li>
