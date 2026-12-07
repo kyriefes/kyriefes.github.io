@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 240 240" width="240" height="240" role="img" aria-label="Wenhui Ou monogram">
+  <defs>
+    <linearGradient id="bg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#0f2942"/>
+      <stop offset="100%" stop-color="#1d4d7a"/>
+    </linearGradient>
+    <linearGradient id="accent" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#c99738"/>
+      <stop offset="100%" stop-color="#e3be6b"/>
+    </linearGradient>
+  </defs>
+  <rect width="240" height="240" rx="28" fill="url(#bg)"/>
+  <rect x="14" y="14" width="212" height="212" rx="20" fill="none" stroke="rgba(255,255,255,0.16)" stroke-width="1.5"/>
+  <text x="120" y="138" text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-size="78" font-weight="600" letter-spacing="2" fill="#f8fafc">WO</text>
+  <rect x="84" y="162" width="72" height="3.5" rx="2" fill="url(#accent)"/>
+  <text x="120" y="190" text-anchor="middle" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif" font-size="13" font-weight="500" letter-spacing="3.5" fill="rgba(241,245,249,0.82)">HKUST · ECE</text>
+</svg>
