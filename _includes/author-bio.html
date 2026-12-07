@@ -1,0 +1,35 @@
+<img src="{{ site.url }}/images/{{ site.owner.avatar }}" class="bio-photo" alt="{{ site.owner.name }} bio photo" width="100" height="100">
+
+<p>{{ site.owner.bio }}</p>
+
+{% if site.owner.email_user and site.owner.email_domain %}<p style="text-indent:0;margin-top:1.5em;"><a href="#contact-email" id="sidebar-email-link" data-u="{{ site.owner.email_user }}" data-d="{{ site.owner.email_domain }}" title="Click to copy email"><i class="icon-mail"></i> <span id="sidebar-email-label">Email</span></a></p>{% endif %}
+
+{% if site.owner.github %}<p style="text-indent:0;"><a href="https://github.com/{{ site.owner.github }}" target="_blank" rel="noopener"><i class="icon-github"></i> GitHub</a></p>{% endif %}
+
+{% if site.owner.scholar %}<p style="text-indent:0;"><a href="{{ site.owner.scholar }}" target="_blank" rel="noopener"><i class="ai ai-google-scholar-square"></i> Google Scholar</a></p>{% endif %}
+
+{% if site.owner.orcid %}<p style="text-indent:0;"><a href="{{ site.owner.orcid }}" target="_blank" rel="noopener"><i class="ai ai-orcid-square"></i> ORCID</a></p>{% endif %}
+
+{% if site.owner.lab %}<p style="text-indent:0;"><a href="{{ site.owner.lab }}" target="_blank" rel="noopener"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" style="vertical-align:-2px;margin-right:3px;" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M3.6 9h16.8M3.6 15h16.8M12 3a14 14 0 0 0 0 18M12 3a14 14 0 0 1 0 18"/></svg>HKUST Lab</a></p>{% endif %}
+
+<script>
+(function () {
+  var el = document.getElementById("sidebar-email-link");
+  var lbl = document.getElementById("sidebar-email-label");
+  if (!el) return;
+  el.addEventListener("click", function (e) {
+    e.preventDefault();
+    var addr = el.getAttribute("data-u") + "@" + el.getAttribute("data-d");
+    if (navigator.clipboard && navigator.clipboard.writeText) {
+      navigator.clipboard.writeText(addr).then(function () {
+        if (lbl) {
+          lbl.textContent = "Email (copied!)";
+          setTimeout(function () { lbl.textContent = "Email"; }, 1800);
+        }
+      });
+    } else {
+      window.location.href = "mai" + "lto:" + addr;
+    }
+  });
+})();
+</script>

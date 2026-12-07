@@ -1,0 +1,58 @@
+# --------------------------------------------------
+#  BASIC SITE INFO
+# --------------------------------------------------
+title: Wenhui Ou
+tagline: Personal academic homepage of Wenhui Ou.
+description: Wenhui Ou — Ph.D. Candidate at HKUST (Optical Wireless Lab) & LPU Architecture Designer Intern at RIVAI, researching AI accelerator architecture, efficient AI inference, and hardware-software co-design.
+
+url: https://kyriefes.github.io
+
+# --------------------------------------------------
+#  AUTHOR / PROFILE DATA
+# --------------------------------------------------
+owner:
+  name: Wenhui Ou
+  avatar: avatar.jpg
+  bio: Live a full life.
+  email_user: wouab
+  email_domain: connect.ust.hk
+  github: kyriefes
+  scholar: https://scholar.google.com/citations?user=cOd5vUMAAAAJ
+  orcid: https://orcid.org/0009-0009-6779-5841
+  lab: https://yuegroup.hkust.edu.hk/home
+
+# --------------------------------------------------
+#  TOP NAVIGATION BAR
+# --------------------------------------------------
+links:
+  - title: About Me
+    url: /
+  - title: Publications
+    url: /publications/
+
+# --------------------------------------------------
+#  BUILD & RENDERING OPTIONS
+# --------------------------------------------------
+timezone: Asia/Hong_Kong
+future: true
+highlighter: rouge
+permalink: /:categories/:title
+
+kramdown:
+  auto_ids: true
+  footnote_nr: 1
+  entity_output: as_char
+  toc_levels: 1..6
+  enable_coderay: false
+
+include: [".htaccess"]
+exclude:
+  - "lib"
+  - "config.rb"
+  - "Capfile"
+  - "config"
+  - "log"
+  - "Rakefile"
+  - "Rakefile.rb"
+  - "tmp"
+  - "less"
